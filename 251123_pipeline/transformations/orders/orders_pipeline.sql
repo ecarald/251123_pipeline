@@ -9,8 +9,8 @@
 CREATE OR REFRESH STREAMING TABLE bronze_db.bronze_orders
 COMMENT 'Ingest raw data from the source'
 TBLPROPERTIES (
-  'quality' = 'bronze',
-  'pipelines.reset.allow' = 'false'
+  'quality' = 'bronze'
+  --'pipelines.reset.allow' = 'false'
 )
 AS
 SELECT
